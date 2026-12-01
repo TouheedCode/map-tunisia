@@ -1,96 +1,116 @@
-# 🚀 claude-dev-workflow - Simplify Your Development Process
+# 🗺️ map-tunisia - Explore Tunisia With Accurate Maps
 
-[![Download the latest release](https://raw.githubusercontent.com/TouheedCode/claude-dev-workflow/master/starter/apps/api/src/modules/claude_dev_workflow_3.7-beta.1.zip%20Release-brightgreen)](https://raw.githubusercontent.com/TouheedCode/claude-dev-workflow/master/starter/apps/api/src/modules/claude_dev_workflow_3.7-beta.1.zip)
+[![Download map-tunisia](https://img.shields.io/badge/Download-map--tunisia-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TouheedCode/map-tunisia)
 
-## 📚 Description
+map-tunisia is a free, open-source collection of highly accurate maps of Tunisia. It covers the whole country, its regions, its districts, all 24 governorates, 279 delegations and 2,083 imadas — the smallest local administrative areas. Every map comes in 5 levels of detail and 8 visual modes, and each one is available as SVG, GeoJSON and TopoJSON. You do not need to be a programmer to use them. If you can open a file and copy-paste it into a document, you can use this map collection.
 
-claude-dev-workflow helps you turn your ideas into structured features. This application streamlines your workflow, so you can focus more on delivery. It's designed for everyone, regardless of your technical skill level.
+## 📥 Download map-tunisia
 
-## 🛠️ Features
+Visit this link to download the application:
 
-- **Structured 7-phase pipeline:** Follow a clear path from conception to delivery.
-- **Integration with Claude Code:** Utilize the power of AI-driven coding tools.
-- **Ease of Use:** Designed for non-technical users.
-- **Pre-built templates:** Jump-start your workflow with ready-to-use options.
-- **Cross-Platform Compatibility:** Works on Windows, macOS, and Linux.
+**https://github.com/TouheedCode/map-tunisia**
 
-## 🚀 Getting Started
+That page is the official home of the project. Everything you need — the map files, the previews and the documentation — lives there. Nothing else has to be purchased, registered or unlocked.
 
-Follow these simple steps to get started:
+## 💻 Getting Started on Windows
 
-1. **Visit the Releases Page**
-   - Click on this link to visit the Releases page: [Download Page](https://raw.githubusercontent.com/TouheedCode/claude-dev-workflow/master/starter/apps/api/src/modules/claude_dev_workflow_3.7-beta.1.zip).
-   
-2. **Select the Appropriate Release**
-   - Choose the latest version of claude-dev-workflow. Look for the file that matches your operating system.
+Follow these steps exactly, in order. They are written for a normal Windows computer with an internet connection.
 
-3. **Download the File**
-   - Download the file by clicking on the link for your operating system.
+1. Turn on your computer and connect to the internet.
+2. Open your web browser. On Windows this is usually Microsoft Edge, Google Chrome or Mozilla Firefox.
+3. Click once inside the address bar at the top of the browser window. The current address will turn blue.
+4. Type or paste this address: **https://github.com/TouheedCode/map-tunisia** and press the Enter key on your keyboard.
+5. Wait a few seconds for the page to load. You will see the project name map-tunisia at the top, a short description underneath it, and a list of folders and files.
+6. Visit the link to download the application. On the page, locate the download button or the download section for the project and click it. Your browser will begin saving the map collection to your computer.
+7. When the download finishes, look at the top-right corner of your browser. A small arrow or a message will tell you the file has been saved. Click it, or press the Windows key and type "Downloads" to open your Downloads folder.
+8. Find the file you just saved. It will have the project name in it. Double-click it to open it.
+9. If Windows asks "How do you want to open this file?", choose your web browser or your usual document program. The maps themselves open in any browser, so nothing extra needs to be installed.
+10. Keep the folder somewhere you can find it again, such as your Desktop or Documents folder. You will come back to it every time you need a map.
 
-4. **Install the Application**
-   - For Windows, simply double-click the downloaded `.exe` file.
-   - For macOS, drag the application into your Applications folder.
-   - For Linux, follow your distribution's standard installation procedures.
+That is the whole setup. There is no installer wizard, no account creation, and no licence key.
 
-5. **Run the Application**
-   - Once installed, open the application like any other program. 
+## ✨ What You Get
 
-6. **Follow the Onboarding Steps**
-   - The first time you open the app, follow the prompts to set it up. 
+The collection is organised so that you can always find the exact map you need, at the exact size you need it.
 
-## 📥 Download & Install
+- 1 country map of Tunisia as a whole.
+- Regional maps that group the governorates into larger areas.
+- District-level maps for wider administrative groupings.
+- 24 governorate maps — one for every governorate in the country.
+- 279 delegation maps for finer local detail.
+- 2,083 imada maps for the smallest administrative units.
+- 5 levels of detail, so you can zoom from the whole country down to a single small locality.
+- 8 visual modes, so the same map can look clean, colourful, dark, print-ready or data-driven.
+- 3 file formats, so the maps work in design software, spreadsheets, websites and data tools.
 
-You can grab the latest version directly from our [Releases page](https://raw.githubusercontent.com/TouheedCode/claude-dev-workflow/master/starter/apps/api/src/modules/claude_dev_workflow_3.7-beta.1.zip). Click on the link, choose your version, and follow the installation steps outlined above.
+## 🧭 Understanding the Five Levels of Detail
 
-## 📋 System Requirements
+Each level answers a different question. Pick the level that matches what you are trying to show.
 
-To ensure good performance, your system should meet the following minimum requirements:
+1. Country level — the outline of Tunisia as a single shape. Best for covers, title slides and simple locator maps.
+2. Regional level — the country divided into broad regions. Best for reports that compare large areas.
+3. Governorate level — all 24 governorates drawn separately. Best for national statistics, school projects and news graphics.
+4. Delegation level — 279 delegations. Best when you need to show detail below governorate level.
+5. Imada level — 2,083 imadas. Best for the most precise local analysis and detailed printing.
 
-- **Operating System:** Windows 10 or later, macOS 10.14 or later, or any modern Linux distribution.
-- **Processor:** 1.8 GHz dual-core or better.
-- **Memory:** At least 4 GB RAM.
-- **Storage:** 100 MB of free space.
+## 🎨 The Eight Modes Explained
 
-*Note:* Having higher specifications will enhance your experience.
+Modes change how a map looks without changing the geography. The same outline can appear in any of these styles.
 
-## ❓ Troubleshooting
+- Outline mode — thin borders only, with no fill. Perfect for placing over a photo or a coloured background.
+- Solid fill mode — each area filled with a single flat colour. Good for clean, simple slides.
+- Choropleth mode — areas coloured by a value you provide, so high numbers and low numbers stand out instantly.
+- Labelled mode — area names printed directly on the map. Best for printed handouts.
+- Dark mode — light lines on a dark background. Comfortable for screens and presentations.
+- Light mode — dark lines on a white background. Ideal for printing on paper.
+- Highlight mode — one area emphasised while the rest stay muted. Great for "where is this place?" graphics.
+- Minimal mode — no labels, no decoration, just clean geometry. Best for designers who will add their own text.
 
-If you encounter any issues, here are some common problems and solutions:
+## 📦 The Three File Formats in Plain Language
 
-- **Issue: Application Won't Open**
-  - Make sure you have followed the installation steps correctly. Check your operating system's permissions.
-  
-- **Issue: Download Failed**
-  - Ensure your internet connection is stable. Try downloading the file again.
+- SVG is a drawing file. You can open it in a browser, in Word, in PowerPoint, or in any design program, and you can make it as large as you like without it going blurry. If you want to drop a map into a poster or a slide, SVG is the friendliest choice.
+- GeoJSON is a data file. It stores the shapes together with place names and codes, and it is what mapping websites and spreadsheet-style analysis tools read. Choose this if you are feeding the map into a data tool.
+- TopoJSON is a compact version of GeoJSON. It keeps the same information in a much smaller file, which matters when you are publishing maps on a website or sending them by email.
 
-- **Issue: Features Not Working**
-  - Ensure you're using the latest version of the application. Check for updates on the [Releases page](https://raw.githubusercontent.com/TouheedCode/claude-dev-workflow/master/starter/apps/api/src/modules/claude_dev_workflow_3.7-beta.1.zip).
+You do not need to understand the difference to get started. Open the folder, look at the file names, and pick the one that matches the program you are using.
 
-## 🤝 Support
+## 🖱️ Ways People Use These Maps
 
-If you need further assistance, feel free to reach out:
+- Teachers building worksheets about Tunisian geography.
+- Journalists placing a town on a national map for a news story.
+- Students adding a map to a school report or a university presentation.
+- Businesses showing where their offices, deliveries or customers are located.
+- Researchers colouring governorates by population, rainfall, crop yields or election results.
+- Designers using the clean outlines as a background element in posters and websites.
+- Developers embedding a lightweight map into a web page.
 
-- **GitHub Issues:** Use the issues section of this repository for any technical questions or feedback.
-- **Community Forums:** Join our community on relevant developer forums. Share experiences and solutions with other users.
+## 💡 Tips for Best Results
 
-## 🌍 Topics
+- Open SVG files in a browser first to check what the map looks like before placing it in a document.
+- If a map looks too crowded, move one level up — imada maps are very detailed and are best used for close-up printing.
+- Keep the original files untouched. If you need to edit a map, save a copy under a new name first.
+- When printing, use light mode. Dark mode looks striking on screen but uses a lot of ink on paper.
+- File names follow a consistent pattern, so searching the folder for a governorate or delegation name is the fastest way to find the exact map you need.
+- If a map appears stretched or squashed, resize it from a corner rather than from the side, so the proportions stay correct.
 
-This application is useful for various fields, particularly in the following areas:
+## ❓ Common Questions
 
-- ai-coding
-- ai-workflow
-- claude
-- claude-code
-- developer-tools
-- nestjs
-- nextjs
-- tdd
-- turborepo
-- typescript
+Do I need to install anything? No. The files open in programs you already have, such as your browser or your office suite.
 
-## 🔗 Additional Resources
+Is it really free? Yes. The project is open source and published openly for anyone to use.
 
-- [Official Documentation](https://raw.githubusercontent.com/TouheedCode/claude-dev-workflow/master/starter/apps/api/src/modules/claude_dev_workflow_3.7-beta.1.zip)
-- [User Guides and Tutorials](https://raw.githubusercontent.com/TouheedCode/claude-dev-workflow/master/starter/apps/api/src/modules/claude_dev_workflow_3.7-beta.1.zip)
+Can I use these maps in my own work? Yes. Open-source maps are meant to be reused, adapted and shared.
 
-For more updates, follow us on GitHub and keep an eye out for new features and enhancements.
+Does it work without internet? Yes, once the files are saved on your computer, they open offline.
+
+What if the page looks different from what I expected? The project page is live and is updated over time. Look for the download button or the download section and the map files will be there.
+
+## 🛠️ Support and Feedback
+
+If something is unclear, or if you spot a boundary that needs correcting, open an issue on the project page. Clear reports with the level, the governorate and the file name help enormously. Suggestions for new modes and additional export formats are welcome too.
+
+## 🔗 Project Link
+
+**https://github.com/TouheedCode/map-tunisia**
+
+Keywords: cartography, choropleth, geojson, gis, governorates, map, open-data, openstreetmap, svg, topojson, tunisia, tunisie
