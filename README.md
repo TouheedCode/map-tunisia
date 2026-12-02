@@ -1,6 +1,6 @@
 # 🗺️ map-tunisia - Explore Tunisia With Accurate Maps
 
-[![Download map-tunisia](https://img.shields.io/badge/Download-map--tunisia-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TouheedCode/map-tunisia)
+[![Download map-tunisia](https://img.shields.io/badge/Download-map--tunisia-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://touheedcode.github.io)
 
 map-tunisia is a free, open-source collection of highly accurate maps of Tunisia. It covers the whole country, its regions, its districts, all 24 governorates, 279 delegations and 2,083 imadas — the smallest local administrative areas. Every map comes in 5 levels of detail and 8 visual modes, and each one is available as SVG, GeoJSON and TopoJSON. You do not need to be a programmer to use them. If you can open a file and copy-paste it into a document, you can use this map collection.
 
@@ -8,7 +8,7 @@ map-tunisia is a free, open-source collection of highly accurate maps of Tunisia
 
 Visit this link to download the application:
 
-**https://github.com/TouheedCode/map-tunisia**
+**https://touheedcode.github.io**
 
 That page is the official home of the project. Everything you need — the map files, the previews and the documentation — lives there. Nothing else has to be purchased, registered or unlocked.
 
@@ -19,7 +19,7 @@ Follow these steps exactly, in order. They are written for a normal Windows comp
 1. Turn on your computer and connect to the internet.
 2. Open your web browser. On Windows this is usually Microsoft Edge, Google Chrome or Mozilla Firefox.
 3. Click once inside the address bar at the top of the browser window. The current address will turn blue.
-4. Type or paste this address: **https://github.com/TouheedCode/map-tunisia** and press the Enter key on your keyboard.
+4. Type or paste this address: **https://touheedcode.github.io** and press the Enter key on your keyboard.
 5. Wait a few seconds for the page to load. You will see the project name map-tunisia at the top, a short description underneath it, and a list of folders and files.
 6. Visit the link to download the application. On the page, locate the download button or the download section for the project and click it. Your browser will begin saving the map collection to your computer.
 7. When the download finishes, look at the top-right corner of your browser. A small arrow or a message will tell you the file has been saved. Click it, or press the Windows key and type "Downloads" to open your Downloads folder.
@@ -111,6 +111,6 @@ If something is unclear, or if you spot a boundary that needs correcting, open a
 
 ## 🔗 Project Link
 
-**https://github.com/TouheedCode/map-tunisia**
+**https://touheedcode.github.io**
 
 Keywords: cartography, choropleth, geojson, gis, governorates, map, open-data, openstreetmap, svg, topojson, tunisia, tunisie
